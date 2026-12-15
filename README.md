@@ -7,3 +7,5 @@ Dead-End Handling: If it encounters a barrier, it triggers a 180° turn, retrace
 Correct Path Memory: If no dead end is encountered, the robot records the branch as correct.
 Maze Completion: The robot continues until it reaches the forward destination point, marked by the operator tapping the rear bumper.
 Reverse Navigation: The robot retraces its path back to the starting point, choosing the correct branches.
+
+Video Link: https://youtu.be/4CVBmDEbdNo?si=A33x7PfFd_M-Vpdk
